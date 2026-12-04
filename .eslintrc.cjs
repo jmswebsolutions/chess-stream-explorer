@@ -16,12 +16,19 @@ module.exports = {
     ],
     '@typescript-eslint/no-unused-vars': [
       'warn',
-      { 
+      {
         argsIgnorePattern: '^_',
         varsIgnorePattern: '^_',
         caughtErrorsIgnorePattern: '^_'
       }
     ],
     'no-console': ['warn', { allow: ['warn', 'error'] }],
+    'no-debugger': 'warn',
+    'no-var': 'error',
+    'prefer-const': 'warn',
+    'eqeqeq': ['error', 'always'],
+    'curly': ['error', 'all'],
+    'no-multiple-empty-lines': ['warn', { max: 2, maxEOF: 1 }],
+    'no-trailing-spaces': 'warn',
   },
 }
